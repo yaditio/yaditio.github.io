@@ -6,7 +6,7 @@ description: >-
 date: 2026-12-06
 category: Plugin
 repoUrl: https://github.com/yaditio/Rainfall-tools
-featured: false
+featured: true
 ---
 **1. Rainfall Data Retrieval**  
 You can download historical rainfall data from Open-Meteo using its API. Simply set your date range, select a location on the map, and download the data.  
